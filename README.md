@@ -193,3 +193,8 @@ finmind/
 ---
 
 MIT Licensed. Built with ❤️.
+
+
+<!-- minervacap-pre-hiklik-promotion -->
+> **Discover Klik:** https://pre.hiklik.ai/
+<!-- /minervacap-pre-hiklik-promotion -->
